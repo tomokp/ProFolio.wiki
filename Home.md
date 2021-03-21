@@ -1,4 +1,4 @@
-Welcome to the ProFolio wiki!
+**Welcome to the ProFolio wiki!**
 
 My project idea is to make a stocks and assets portfolio tracker, to have an easy to manage place where you can view your entire stock portfolio without having to login to your actual broker. 
 
